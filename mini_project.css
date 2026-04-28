@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Domine", serif;
+
+}
+
+.nav_links {
+    position: fixed;
+    background-color: rgba(15, 15, 15, 0.715);    
+    backdrop-filter: blur(20px);
+    display: flex;
+    top: 0;
+    left: 0;
+    height: 50px;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;   
+    z-index: 100;
+}
+
+
+
+.nav_links .btn_one {
+    padding: 20px;
+    font-size: 30px;
+}
+
+.nav_links .nav1,
+.btn_one {
+
+    padding: 10px;
+    color: white;
+    font-weight: 600;
+    transition: all 0.2s linear;
+
+}
+
+.main_box {
+    background-image: url(/html/photo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.sidebar_menu {
+    border: 2px solid rgba(255, 255, 255, 0.47);
+    position: fixed;
+    top: 0;
+    left: -360px;
+    height: 100vh;
+    width: 300px;
+    box-shadow: 0px 0px 6px gainsboro;
+    background-color: rgba(38, 37, 37, 0.6);
+    transition: all 0.2s linear;
+    z-index: 9999;
+    backdrop-filter: blur(20px);
+    overflow-y: auto; /* makes sidebar scrollable */
+}
+
+.sidebar_menu .logo {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    box-shadow: 0px 0px 6px gainsboro;
+}
+
+.sidebar_menu .logo a {
+    position: absolute;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    left: 80px;
+
+}
+
+.sidebar_menu .btn_two i {
+    color: rgb(198, 182, 182);
+    font-size: 28px;
+    font-weight: 700;
+    position: absolute;
+    left: 260px;
+    top: 18px;
+    cursor: pointer;
+    font-size: 26px;
+    transition: all 0.2s linear;
+}
+
+
+.sidebar_menu .menu {
+    position: absolute;
+    width: 100%;
+    top: 80px;
+
+}
+
+.sidebar_menu .menu ul li {
+    margin: 7px;
+    padding: 14px 25px;
+
+}
+
+.sidebar_menu .menu ul li i,
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 4px;
+    transition: all 0.2s linear;
+}
+
+.sidebar_menu .social_media {
+    position: absolute;
+    bottom: 50px;
+    left: 25%;
+    transition: all 0.2s linear;
+}
+
+.sidebar_menu .social_media ul i {
+    color: white;
+    opacity: 0.5;
+    padding: 0.5px;
+    transition: all 0.2s linear;
+}
+
+.nav_links .btn_one:hover {
+    text-shadow: 0 0 4px rgba(255, 255, 255, 0.6);
+   
+}
+
+.nav_links .nav1:hover {
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.6);
+
+}
+
+.sidebar_menu .menu ul li:hover {
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.6);
+    border: 2px solid rgba(255, 255, 255, 0.47);
+}
+
+.sidebar_menu .social_media ul i:hover {
+    color: white;
+    opacity: 1;
+    transform: scale(1.5);
+}
+
+.btn_one i:hover {
+    font-size: 34px;
+}
+
+.btn_two i:hover {
+    font-size: 30px;
+}
+
+#check:checked~.sidebar_menu {
+    left: 0;
+}
+
+#check:checked~.btn_one i {
+    opacity: 0;
+}
+
+#check:checked~.sidebar_menu .btn_two i {
+    opacity: 1;
+}
+
+#check {
+    display: none;
+}
+
+
+
+.footer {
+    position: fixed;
+    background-color: rgba(15, 15, 15, 0.715);
+    box-shadow: 0px 0px 4px gainsboro;
+    backdrop-filter: blur(20px);
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+
+}
+
+.footer p {
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+}
+
